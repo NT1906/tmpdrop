@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# tmpdrop runtime data (SQLite db, uploads, secret)
+/data
+!.env.example
